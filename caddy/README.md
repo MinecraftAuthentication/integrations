@@ -199,9 +199,6 @@ Allowed requests get the placeholders `{mcauth.uuid}` and `{mcauth.name}`.
   	}
   }
   ```
-- Grant tokens currently have no `aud` or `exp` claim. A token another MinecraftAuth.me
-  application received could be replayed here within the 10-minute window. The module already
-  checks `aud` and `exp` whenever a token carries them.
 - Membership and LuckPerms permissions are rechecked (subject to `membership_ttl`) on every request, so access goes away when
   a player stops supporting you. Removing them from a `player` rule takes effect immediately.
 
