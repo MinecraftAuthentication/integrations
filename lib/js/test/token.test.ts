@@ -113,7 +113,7 @@ describe("verifyGrantToken", () => {
   it("only includes well-formed accounts of known platforms", async () => {
     const claims = await verify({
       ...validClaims(new Date()),
-      minecraft: { identifier: NOTCH, name: "Notch", avatar: "https://crafatar.com/x" },
+      minecraft: { identifier: NOTCH, name: "Notch", avatar: "https://heads.discordsrv.com/x" },
       discord: undefined,
       twitch: { name: "no identifier" },
       patreon: "not an object",
@@ -121,7 +121,7 @@ describe("verifyGrantToken", () => {
       unknown: { identifier: "ignored" },
     });
     expect(claims.accounts).toEqual({
-      minecraft: { identifier: NOTCH, name: "Notch", avatar: "https://crafatar.com/x" },
+      minecraft: { identifier: NOTCH, name: "Notch", avatar: "https://heads.discordsrv.com/x" },
       google: { identifier: "UC123" },
     });
   });

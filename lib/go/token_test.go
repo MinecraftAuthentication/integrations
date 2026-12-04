@@ -121,7 +121,7 @@ func TestVerifyClock(t *testing.T) {
 
 func TestVerifyAccounts(t *testing.T) {
 	c := validClaims(time.Now())
-	c["minecraft"] = map[string]any{"identifier": notch, "name": "Notch", "avatar": "https://crafatar.com/x"}
+	c["minecraft"] = map[string]any{"identifier": notch, "name": "Notch", "avatar": "https://heads.discordsrv.com/x"}
 	c["twitch"] = map[string]any{"name": "no identifier"}
 	c["patreon"] = "not an object"
 	c["google"] = map[string]any{"identifier": "UC123"}
@@ -130,7 +130,7 @@ func TestVerifyAccounts(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if mc, _ := claims.Minecraft(); mc.Avatar != "https://crafatar.com/x" {
+	if mc, _ := claims.Minecraft(); mc.Avatar != "https://heads.discordsrv.com/x" {
 		t.Errorf("avatar not read: %+v", mc)
 	}
 	if g := claims.Accounts[Google]; g.Identifier != "UC123" || g.Name != "" {
