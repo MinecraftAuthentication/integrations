@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/MinecraftAuthentication/integrations/lib/go/v2 v2.2.0
 	github.com/caddyserver/caddy/v2 v2.11.9
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/net v0.63.0
 )
