@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-serialization = "1.13.0"
 shadow = "9.6.1"
 caffeine = "2.9.3" # 3.x requires Java 11; common targets Java 8 (Forge 1.16.5)
