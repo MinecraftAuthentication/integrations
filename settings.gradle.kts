@@ -10,7 +10,7 @@ pluginManagement {
         maven("https://maven.neoforged.net/releases/") { name = "neoforge" }
     }
     plugins {
-        id("dev.architectury.loom") version "1.17.494"
+        id("dev.architectury.loom") version "1.17.495"
     }
 }
 
